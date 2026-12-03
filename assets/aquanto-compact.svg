@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" role="img" aria-labelledby="title">
+  <title id="title">Aquanto compacto</title>
+  <rect width="72" height="72" rx="22" fill="#0f1a2a"/>
+  <path d="M16 49c9-21 20-28 40-22M16 58c10-16 23-20 42-13" fill="none" stroke="#f4efe6" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="51" cy="27" r="6" fill="#ff7043"/>
+  <text x="88" y="46" fill="#0f1a2a" font-family="Arial, sans-serif" font-size="31" font-weight="800" letter-spacing="-1.5">AQUANTO</text>
+</svg>

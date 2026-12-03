@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" role="img" aria-labelledby="title">
+  <title id="title">Aquanto monocromo</title>
+  <rect width="96" height="96" rx="28" fill="#0f1a2a"/>
+  <path d="M22 62c10-27 25-36 50-28M22 73c13-21 29-26 52-18" fill="none" stroke="#fff8ef" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="66" cy="34" r="8" fill="#fff8ef"/><path d="M73 58h-9" stroke="#fff8ef" stroke-width="4" stroke-linecap="round"/>
+  <text x="116" y="61" fill="#fff8ef" font-family="Arial, sans-serif" font-size="43" font-weight="800" letter-spacing="-2">AQUANTO</text>
+</svg>

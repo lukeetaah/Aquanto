@@ -5,6 +5,7 @@
 La aplicación organiza información tomada del archivo original compartido para este proyecto, identificado como `Precios diciembre CCA.pdf` y atribuido a la Cámara del Comercio Automotor.
 
 - Archivo original: https://drive.google.com/file/d/168ssUtM8m6J1wwW8Z6mTgsRbFxcCokQ8/view
+- Contexto editorial del enlace: https://www.infobae.com/economia/2026/12/03/cuanto-vale-tu-auto-usado-todos-los-precios-actualizados-de-diciembre-2026-modelo-por-modelo/
 - Lista oficial de CCA: https://cca.org.ar/lista-de-precios/
 
 Aquanto es una herramienta independiente. No representa, no es un canal oficial, no está afiliada y no cuenta con aval declarado de la Cámara del Comercio Automotor.
